@@ -1,0 +1,11 @@
+name: react-enterprise-dashboard-demo
+
+# Single static service. The app is fully client-side (MSW mocks every API call),
+# so no backend container is needed.
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8082:80"
